@@ -10,8 +10,8 @@ function App() {
 
   return (
     <>
-     <h1 class="container py-4 text-center">Giełda podręczników</h1>
-     <p class="conatiner py-4 text-center">Strona z giełdą podreczników</p>
+     <h1 className="container py-4 text-center">Giełda podręczników</h1>
+     <p className="conatiner py-4 text-center">Strona z giełdą podreczników</p>
     </>
   )
 }
